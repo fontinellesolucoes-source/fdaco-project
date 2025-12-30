@@ -1,0 +1,141 @@
+[
+  {
+    "id": "telha-galvalume",
+    "title": "Telha Galvalume",
+    "description": "Fabricação de telhas galvalume sob medida, AZ-150 nacional, proporcionando maior economia evitando perdas de material em seu projeto.",
+    "category": "Coberturas",
+    "image": "/images/galvalume-sheet.webp",
+    "specs": [
+      "0.38 MM x 1080 MM",
+      "0.40 MM x 1080 MM",
+      "0.41 MM x 1080 MM",
+      "0.43 MM x 1080 MM"
+    ]
+  },
+  {
+    "id": "perfil-metalico",
+    "title": "Perfil Metálico",
+    "description": "Perfis metálicos industriais em aço carbono e galvanizado. Soluções que combinam resistência, durabilidade e precisão técnica para construção civil e estruturas metálicas.",
+    "category": "Estrutural",
+    "image": "/images/steel-profiles.jpg",
+    "specs": [
+      "PERFIL U 3 x 1.1/2 x 1,80MM",
+      "PERFIL U 2 x 1 x 1,80MM",
+      "PERFIL 3 x 1.1/2 x 2,00MM",
+      "PERFIL 2 x 1 x 2,00MM"
+    ]
+  },
+  {
+    "id": "vergalhao",
+    "title": "Vergalhão",
+    "description": "Vergalhão corrugado ideal para estruturas de concreto armado. Garante maior aderência e resistência em fundações, colunas, vigas e lajes.",
+    "category": "Construção Civil",
+    "image": "/images/rebar.webp",
+    "specs": [
+      "VERGALHÃO 4,20MM",
+      "VERGALHÃO 5,0MM",
+      "VERGALHÃO ¼ (6,3MM)",
+      "VERGALHÃO 5/16 (8,00MM)",
+      "VERGALHÃO ⅜ (10,00MM)",
+      "VERGALHÃO ½ (12,50MM)",
+      "VERGALHÃO ⅝ (16,00MM)",
+      "VERGALHÃO ¾ (19,00MM)"
+    ]
+  },
+  {
+    "id": "trelica",
+    "title": "Treliça",
+    "description": "Estrutura composta por barras de aço unidas em triângulos. Oferece elevada resistência mecânica com menor consumo de material, ideal para vencer grandes vãos.",
+    "category": "Estrutural",
+    "image": "/images/truss.jpg",
+    "specs": [
+      "TRELIÇA TG-8",
+      "TRELIÇA TG-12"
+    ]
+  },
+  {
+    "id": "tela-soldada",
+    "title": "Tela Soldada",
+    "description": "Armadura pré-fabricada de fios de aço CA-60 soldados. Garante rigidez e uniformidade para reforço em estruturas de concreto armado.",
+    "category": "Construção Civil",
+    "image": "/images/welded-mesh.jpg",
+    "specs": [
+      "TELA - Q61",
+      "TELA - Q75",
+      "TELA - Q92",
+      "TELA - Q138",
+      "TELA - Q196",
+      "TELA - Q283"
+    ]
+  },
+  {
+    "id": "estribo",
+    "title": "Estribo",
+    "description": "Elementos fundamentais para armaduras de concreto armado, atuando no travamento dos vergalhões. Fabricados com vergalhão nervurado de alta aderência.",
+    "category": "Construção Civil",
+    "image": "/images/stirrup.jpg",
+    "specs": [
+      "ESTRIBO 7 x 17",
+      "ESTRIBO 7 x 27",
+      "ESTRIBO 17 x 17"
+    ]
+  },
+  {
+    "id": "metalon",
+    "title": "Metalon",
+    "description": "Tubo metálico de seção quadrada, retangular ou redonda. Fabricado em aço carbono ou galvanizado, oferece versatilidade e resistência para diversos projetos.",
+    "category": "Serralheria",
+    "image": "/images/metalon.jpg",
+    "specs": [
+      "METALON - TUBO",
+      "METALON - TUBO GALVANIZADO"
+    ]
+  },
+  {
+    "id": "chapa-galvanizada",
+    "title": "Chapa Galvanizada",
+    "description": "Chapa de aço revestida com zinco para proteção contra corrosão. Alta durabilidade para ambientes com umidade e exposição a elementos corrosivos.",
+    "category": "Industrial",
+    "image": "/images/galvanized-sheet.jpg",
+    "specs": [
+      "Venda por KG",
+      "Diversas espessuras disponíveis"
+    ]
+  },
+  {
+    "id": "telha-pop",
+    "title": "Telha Pop",
+    "description": "Variedade de telhas pops para diferentes necessidades de construção. Opções em galvalume, galvanizada, pintada e alumínio.",
+    "category": "Coberturas",
+    "image": "/images/pop-roof.jpg",
+    "specs": [
+      "TELHA POP GALVALUME 2,44 x 0,66",
+      "TELHA POP GALVANIZADA 2,44 x 0,66",
+      "TELHA POP VERMELHA GALV. 2,44 x 0,66",
+      "TELHA POP ALUMINIO 2,44 x 0,66"
+    ]
+  },
+  {
+    "id": "chapa-naval",
+    "title": "Chapa Naval",
+    "description": "Chapa de aço carbono especial para ambientes marítimos e industriais pesados. Alta resistência mecânica e à corrosão para estaleiros e plataformas.",
+    "category": "Naval / Industrial",
+    "image": "/images/naval-plate.jpg",
+    "specs": [
+      "Aço Carbono Naval",
+      "Alta soldabilidade",
+      "Resistência à corrosão"
+    ]
+  },
+  {
+    "id": "corte-dobra",
+    "title": "Corte e Dobra",
+    "description": "Serviço industrial de corte e dobra de chapas para fabricação de peças metálicas personalizadas para construção civil, indústria naval e automotiva.",
+    "category": "Serviços",
+    "image": "/images/bending.jpg",
+    "specs": [
+      "Projetos sob medida",
+      "Alta precisão"
+    ]
+  }
+]
