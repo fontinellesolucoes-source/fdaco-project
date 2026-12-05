@@ -6,6 +6,9 @@
 dist/
 build/
 *.dist
+fd-aco-site-GTM/
+fd-aco-site-GTM.zip
+.hostinger/
 
 # Environment variables
 .env

@@ -21,7 +21,7 @@ export default function Applications() {
           {
             title: "Galpões Industriais",
             desc: "Estruturas robustas para grandes vãos livres, ideais para centros logísticos e fábricas. Nossas telhas e perfis garantem rapidez na montagem e durabilidade extrema.",
-            image: "/images/industrial-warehouse.jpg",
+            image: "https://files.manuscdn.com/user_upload_by_module/session_file/310419663029278871/cTGuzislSkXrKUho.jpg",
             features: ["Vãos livres amplos", "Montagem rápida", "Baixa manutenção"]
           },
           {

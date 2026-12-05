@@ -1,8 +1,5 @@
 import { Link, useLocation } from "wouter";
-import { Menu, X, Phone, Mail, MapPin, Instagram, Facebook, Linkedin, ShoppingCart, User } from "lucide-react";
-import { useAuth } from "@/_core/hooks/useAuth";
-import { trpc } from "@/lib/trpc";
-import { getLoginUrl } from "@/const";
+import { Menu, X, Phone, Mail, MapPin, Instagram, Facebook, Linkedin } from "lucide-react";
 import { useState, useEffect } from "react";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
@@ -11,13 +8,6 @@ export default function Layout({ children }: { children: React.ReactNode }) {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const [location] = useLocation();
-  const { user } = useAuth();
-  
-  const { data: cartData } = trpc.cart.get.useQuery(undefined, {
-    enabled: !!user,
-  });
-  
-  const cartItemCount = cartData?.itemCount ?? 0;
 
   useEffect(() => {
     const handleScroll = () => {
@@ -35,7 +25,6 @@ export default function Layout({ children }: { children: React.ReactNode }) {
     { name: "Home", href: "/" },
     { name: "Quem Somos", href: "/quem-somos" },
     { name: "Produtos", href: "/produtos" },
-    { name: "Loja", href: "/loja" },
     { name: "Diferenciais", href: "/diferenciais" },
     { name: "Aplicações", href: "/aplicacoes" },
     { name: "Contato", href: "/contato" },
@@ -61,7 +50,6 @@ export default function Layout({ children }: { children: React.ReactNode }) {
             </span>
           </div>
           <div className="flex items-center gap-4">
-            
             <div className="flex gap-3">
               <a href="https://www.instagram.com/fdaco_/" target="_blank" rel="noopener noreferrer">
                 <Instagram className="w-3 h-3 hover:text-primary cursor-pointer transition-colors" />
@@ -80,7 +68,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
         className={cn(
           "fixed left-0 right-0 z-50 w-full border-b border-zinc-800 transition-all duration-300",
           scrolled ? "bg-black/95 backdrop-blur-sm py-2" : "bg-black py-4",
-          "top-0 md:top-[40px]" // Mobile: top-0, Desktop: below Top Bar
+          "top-0 md:top-[40px]"
         )}
       >
         <div className="container mx-auto px-4 flex justify-between items-center">
@@ -111,33 +99,6 @@ export default function Layout({ children }: { children: React.ReactNode }) {
                 </span>
               </Link>
             ))}
-            {/* Cart Icon */}
-            <Link href="/carrinho">
-              <div className="relative cursor-pointer group">
-                <ShoppingCart className="w-6 h-6 text-zinc-300 group-hover:text-primary transition-colors" />
-                {cartItemCount > 0 && (
-                  <span className="absolute -top-2 -right-2 bg-primary text-black text-xs font-bold w-5 h-5 rounded-full flex items-center justify-center">
-                    {cartItemCount}
-                  </span>
-                )}
-              </div>
-            </Link>
-            
-            {/* User Menu */}
-            {user ? (
-              <Link href="/meus-pedidos">
-                <div className="flex items-center gap-2 text-zinc-300 hover:text-primary transition-colors cursor-pointer">
-                  <User className="w-5 h-5" />
-                  <span className="text-sm font-mono hidden xl:inline">MEUS PEDIDOS</span>
-                </div>
-              </Link>
-            ) : (
-              <button onClick={() => window.location.href = getLoginUrl()} className="flex items-center gap-2 text-zinc-300 hover:text-primary transition-colors">
-                <User className="w-5 h-5" />
-                <span className="text-sm font-mono hidden xl:inline">ENTRAR</span>
-              </button>
-            )}
-            
             <a href="https://api.whatsapp.com/send?phone=5592992002002&text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento.%20Estou%20entrando%20em%20contato%20diretamente%20do%20site.%20&utm_source=site&utm_medium=button_whatsapp&utm_campaign=cliente_site" target="_blank" rel="noopener noreferrer">
               <Button className="bg-primary text-black hover:bg-white hover:text-black font-bold font-display tracking-wide rounded-none border-2 border-primary hover:border-white transition-all">
                 SOLICITAR ORÇAMENTO
@@ -145,25 +106,13 @@ export default function Layout({ children }: { children: React.ReactNode }) {
             </a>
           </nav>
 
-          {/* Mobile Cart & Menu Toggle */}
-          <div className="lg:hidden flex items-center gap-4">
-            <Link href="/carrinho">
-              <div className="relative cursor-pointer">
-                <ShoppingCart className="w-6 h-6 text-zinc-300" />
-                {cartItemCount > 0 && (
-                  <span className="absolute -top-2 -right-2 bg-primary text-black text-xs font-bold w-5 h-5 rounded-full flex items-center justify-center">
-                    {cartItemCount}
-                  </span>
-                )}
-              </div>
-            </Link>
-            <button 
-              className="text-white hover:text-primary transition-colors"
-              onClick={() => setIsMenuOpen(!isMenuOpen)}
-            >
-              {isMenuOpen ? <X size={32} /> : <Menu size={32} />}
-            </button>
-          </div>
+          {/* Mobile Menu Toggle */}
+          <button 
+            className="lg:hidden text-white hover:text-primary transition-colors"
+            onClick={() => setIsMenuOpen(!isMenuOpen)}
+          >
+            {isMenuOpen ? <X size={32} /> : <Menu size={32} />}
+          </button>
         </div>
       </header>
 
@@ -179,31 +128,11 @@ export default function Layout({ children }: { children: React.ReactNode }) {
                 </span>
               </Link>
             ))}
-            {/* Mobile User Actions */}
-            <div className="border-t border-zinc-800 pt-6 mt-2 space-y-4">
-              {user ? (
-                <Link href="/meus-pedidos">
-                  <Button variant="outline" className="w-full border-zinc-700 text-white hover:bg-zinc-800 font-display text-lg py-5">
-                    <User className="w-5 h-5 mr-2" />
-                    MEUS PEDIDOS
-                  </Button>
-                </Link>
-              ) : (
-                <Button 
-                  onClick={() => window.location.href = getLoginUrl()} 
-                  variant="outline" 
-                  className="w-full border-zinc-700 text-white hover:bg-zinc-800 font-display text-lg py-5"
-                >
-                  <User className="w-5 h-5 mr-2" />
-                  ENTRAR
-                </Button>
-              )}
-              <a href="https://api.whatsapp.com/send?phone=5592992002002&text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento.%20Estou%20entrando%20em%20contato%20diretamente%20do%20site.%20&utm_source=site&utm_medium=button_whatsapp&utm_campaign=cliente_site" target="_blank" rel="noopener noreferrer" className="w-full block">
-                <Button className="w-full bg-primary text-black hover:bg-white font-bold font-display text-xl py-6 rounded-none">
-                  SOLICITAR ORÇAMENTO
-                </Button>
-              </a>
-            </div>
+            <a href="https://api.whatsapp.com/send?phone=5592992002002&text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento.%20Estou%20entrando%20em%20contato%20diretamente%20do%20site.%20&utm_source=site&utm_medium=button_whatsapp&utm_campaign=cliente_site" target="_blank" rel="noopener noreferrer" className="w-full mt-4 block">
+              <Button className="w-full bg-primary text-black hover:bg-white font-bold font-display text-xl py-6 rounded-none">
+                SOLICITAR ORÇAMENTO
+              </Button>
+            </a>
           </nav>
         </div>
       )}

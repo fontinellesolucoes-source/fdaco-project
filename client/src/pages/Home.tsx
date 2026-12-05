@@ -45,7 +45,7 @@ export default function Home() {
             poster="/images/steel-factory.webp"
             className="w-full h-full object-cover opacity-40"
           >
-            <source src="/images/header.mp4" type="video/mp4" />
+            <source src="https://files.manuscdn.com/user_upload_by_module/session_file/310419663029278871/aXXZIHjRTUqHTzFp.mp4" type="video/mp4" />
             Seu navegador não suporta vídeos HTML5.
           </video>
           <div className="absolute inset-0 bg-gradient-to-r from-black via-black/80 to-transparent"></div>
@@ -250,7 +250,7 @@ export default function Home() {
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-4">
             {[
-              { title: "Galpões Industriais", img: "/images/industrial-warehouse.webp" },
+              { title: "Galpões Industriais", img: "https://files.manuscdn.com/user_upload_by_module/session_file/310419663029278871/cTGuzislSkXrKUho.jpg" },
               { title: "Obras Residenciais", img: "/images/modern-house.webp" },
               { title: "Estruturas Metálicas", img: "/images/steel-structure.webp" },
               { title: "Serralherias", img: "/images/welding.webp" },

@@ -51,7 +51,7 @@ export default function About() {
             <div className="relative h-full min-h-[500px]">
               <div className="absolute inset-0 border-2 border-zinc-800 translate-x-4 translate-y-4"></div>
               <img 
-                src="/images/fdsomos.png" 
+                src="https://files.manuscdn.com/user_upload_by_module/session_file/310419663029278871/YtsLgbfrEgREqTxk.png" 
                 alt="Fachada FD AÇO" 
                 className="absolute inset-0 w-full h-full object-cover grayscale contrast-125"
               />

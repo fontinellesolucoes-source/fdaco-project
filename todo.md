@@ -64,3 +64,30 @@
 - [x] Otimização de imagens (WebP)
 - [x] SEO básico configurado
 - [x] Responsividade mobile
+
+## Fase 7: Remoção do E-commerce e Preparação para Hospedagem Estática
+- [x] Remover páginas de e-commerce (Catalog, ProductDetail, Cart, Checkout, OrderConfirmation, MyOrders)
+- [x] Remover páginas admin (Dashboard, Products, ProductForm, Categories, Orders, OrderDetail)
+- [x] Remover componente AdminLayout
+- [x] Remover referências de e-commerce do Layout (carrinho, login, loja)
+- [x] Remover rotas de e-commerce do App.tsx
+- [x] Remover routers tRPC de e-commerce (category, product, cart, order, address)
+- [x] Remover tabelas de e-commerce do schema do banco de dados
+- [x] Remover dependências desnecessárias (tRPC, drizzle, etc.)
+- [x] Converter projeto para site estático (apenas HTML/CSS/JS)
+- [x] Configurar build para gerar pasta dist/ pronta para upload na Hostinger
+- [x] Testar build estático
+- [x] Salvar checkpoint final
+
+## Fase 8: Correção do Erro de Deploy
+- [x] Restaurar server/routers.ts mínimo para compatibilidade com deploy Manus
+- [x] Restaurar server/db.ts mínimo
+- [x] Testar e salvar checkpoint
+
+## Fase 9: Conversão para Site 100% Estático
+- [x] Remover main.tsx com tRPC/React Query e simplificar
+- [x] Remover server/routers.ts, server/db.ts, server/storage.ts
+- [x] Remover dependências de backend do package.json
+- [x] Ajustar vite.config.ts e package.json para build estático puro
+- [x] Garantir que build gera apenas HTML/CSS/JS
+- [x] Salvar checkpoint e entregar
